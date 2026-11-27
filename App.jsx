@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { NavLink, Link, Route, Routes, useLocation } from 'react-router-dom'
 
-const profile = '/images/profile.jpeg'
+const profile = '/profile.jpeg'
 const projects = [
   {
     number: '01', name: 'Weather Dashboard', type: 'Personal project', stack: 'MERN / React',
